@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Slava’s AI Builder Lab</title>
+  <style>
+    :root{--bg:#0f1222;--card:#171b31;--text:#eef2ff;--muted:#b8c2ee;--accent:#ffd54d}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(circle at 10% 0%, #1d2340 0%, var(--bg) 45%);color:var(--text)}
+    .wrap{max-width:1050px;margin:0 auto;padding:32px 18px 60px}
+    .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center}
+    @media (max-width:900px){.hero{grid-template-columns:1fr}}
+    .tag{display:inline-block;background:#2a325c;color:#cfd9ff;padding:6px 10px;border-radius:999px;font-size:12px;margin-bottom:10px}
+    h1{font-size:clamp(30px,5vw,54px);line-height:1.06;margin:0 0 12px}
+    .lead{font-size:18px;color:var(--muted);margin:0 0 18px;line-height:1.5}
+    .actions{display:flex;gap:10px;flex-wrap:wrap}
+    .btn{padding:11px 15px;border-radius:10px;text-decoration:none;font-weight:700}
+    .btn-primary{background:var(--accent);color:#1c1500}
+    .btn-ghost{border:1px solid #3b4786;color:#d9e2ff}
+    .photo{background:var(--card);border:1px solid #2a325c;border-radius:16px;padding:10px}
+    .photo img{width:100%;display:block;border-radius:12px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:26px}
+    .card{background:var(--card);border:1px solid #2a325c;border-radius:12px;padding:14px}
+    .card h3{margin:0 0 6px;font-size:17px}
+    .card p{margin:0;color:var(--muted);font-size:14px;line-height:1.45}
+    footer{margin-top:26px;color:#93a2da;font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <div>
+        <span class="tag">Personal AI Project</span>
+        <h1>Slava’s Etsy AI Platform</h1>
+        <p class="lead">A lightweight landing page for your upcoming agentic system: listing optimization, trend scouting, competitor research, and creative generation.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#">Start Building</a>
+          <a class="btn btn-ghost" href="#">View Roadmap</a>
+        </div>
+      </div>
+      <div class="photo">
+        <img src="./slava.jpg" alt="Slava" />
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card"><h3>Listing Optimizer</h3><p>Generate title, tags, and description variants with SEO-focused intent.</p></div>
+      <div class="card"><h3>Trend Scout</h3><p>Track relevant category momentum and identify seasonal opportunities.</p></div>
+      <div class="card"><h3>Competitor Radar</h3><p>Analyze competing listings and surface strategic content gaps.</p></div>
+      <div class="card"><h3>Creative Assistant</h3><p>Prepare image prompt templates for listing visuals and A/B tests.</p></div>
+    </section>
+
+    <footer>Built for Slava · Powered by Hosty</footer>
+  </div>
+</body>
+</html>
